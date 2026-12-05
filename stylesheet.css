@@ -396,6 +396,7 @@ p:last-child { margin-bottom: 0; }
 }
 .bio-timeline > li:first-child { padding-top: 0; border-top: 0; }
 .bio-timeline > li:last-child { padding-bottom: 0; border-bottom: 0; }
+.bio-timeline > li > :only-child { grid-column: 2; }
 .bio-timeline time, .bio-timeline .timeline-date {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
