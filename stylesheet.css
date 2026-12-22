@@ -290,7 +290,7 @@ p:last-child { margin-bottom: 0; }
 .timeline p { margin-bottom: .45rem; }
 .timeline p:last-child { margin-bottom: 0; }
 .news-timeline { line-height: 1.55; }
-.news-timeline strong { color: var(--accent-dark); }
+.news-timeline strong { color: var(--accent); font-weight: 700; }
 
 .archive { margin-top: 1rem; }
 .archive summary { color: var(--accent); cursor: pointer; font-weight: 650; }
