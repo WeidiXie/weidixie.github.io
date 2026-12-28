@@ -29,6 +29,7 @@
           entry.querySelector('.publication-authors')?.textContent,
           entry.querySelector('.publication-meta')?.textContent,
           entry.dataset.alternateTitle,
+          entry.dataset.year,
         ].join(' ')),
       })),
     })),
